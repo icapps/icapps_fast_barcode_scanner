@@ -1,3 +1,9 @@
+## 1.6.0
+
+- Migrated the Android plugin to built-in Kotlin
+- Added Swift Package Manager support for iOS
+- Requires Flutter 3.44 and iOS 13
+
 
 ## 1.5.2
 
